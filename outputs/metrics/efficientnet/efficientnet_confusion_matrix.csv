@@ -1,0 +1,5 @@
+,cataract,diabetic_retinopathy,glaucoma,normal
+cataract,193,0,8,7
+diabetic_retinopathy,0,220,0,0
+glaucoma,2,1,168,30
+normal,2,0,14,199

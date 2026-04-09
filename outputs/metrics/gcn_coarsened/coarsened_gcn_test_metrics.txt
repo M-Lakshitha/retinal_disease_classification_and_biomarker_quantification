@@ -1,0 +1,3 @@
+Best Epoch    : 169
+Best Val Loss : 0.037853
+Test Accuracy : 0.992908

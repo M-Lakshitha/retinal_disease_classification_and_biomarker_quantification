@@ -1,0 +1,5 @@
+Feature,AUC,Opt_Threshold,Sensitivity,Specificity,PPV,NPV,Accuracy,TP,TN,FP,FN
+log_laplacian_variance,0.8162,-3.583203,0.9008,0.3799,0.584,0.7984,0.6359,935,408,666,103
+vessel_contrast,0.5099,-0.956271,0.9037,0.0149,0.4699,0.1379,0.4517,938,16,1058,100
+power_spectrum_slope,0.866,-2.135667,0.9008,0.5568,0.6627,0.8531,0.7259,935,598,476,103
+Combined_Logistic,0.9355,,,,,,,0,0,0,0

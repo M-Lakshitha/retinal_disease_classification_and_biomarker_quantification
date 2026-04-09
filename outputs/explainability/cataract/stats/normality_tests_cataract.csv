@@ -1,0 +1,4 @@
+Feature,ShapiroWilk_p,KS_p,DAgostino_p,Anderson_stat,Anderson_crit5,SW_normal,KS_normal,DAG_normal,AD_normal,Decision
+log_laplacian_variance,0.0,1e-06,0.0,16.8967,0.784,False,False,False,False,Non-parametric
+vessel_contrast,0.0,0.0,0.0,18.2674,0.784,False,False,False,False,Non-parametric
+power_spectrum_slope,0.0,0.0,0.0,16.8684,0.784,False,False,False,False,Non-parametric

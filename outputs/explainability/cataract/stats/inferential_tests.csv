@@ -1,0 +1,4 @@
+Feature,N_Diseased,N_Normal,MannWhitney_U,MannWhitney_p,Rank_Biserial_r,Effect_Interpretation,Cohens_d_reference,Significant_0.05
+log_laplacian_variance,1038,1074,204877.0,0.0,0.6324,Large,-1.3387,True
+vessel_contrast,1038,1074,546399.0,0.432115,0.0197,Small,-0.2293,False
+power_spectrum_slope,1038,1074,965386.0,0.0,-0.7319,Large,1.5042,True

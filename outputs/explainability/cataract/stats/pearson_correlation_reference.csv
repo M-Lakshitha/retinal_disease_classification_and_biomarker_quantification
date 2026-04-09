@@ -1,0 +1,4 @@
+,log_laplacian_variance,vessel_contrast,power_spectrum_slope
+log_laplacian_variance,1.0,-0.5309058950563591,-0.877258998792061
+vessel_contrast,-0.5309058950563591,1.0,0.42719311193082277
+power_spectrum_slope,-0.877258998792061,0.42719311193082277,1.0

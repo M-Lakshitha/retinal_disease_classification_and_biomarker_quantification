@@ -1,0 +1,67 @@
+# =============================================================================
+# Eye Disease Classification & Explainability — .gitignore
+# =============================================================================
+
+# Data — never commit raw or preprocessed images
+data/raw/
+data/preprocessed/
+
+# Model weights — large binary files
+outputs/weights/
+*.h5
+*.keras
+*.pt
+*.pth
+*.tflite
+*.pb
+
+# Extracted features — large numpy arrays
+outputs/features/
+*.npy
+*.npz
+
+# Pickle files
+*.pkl
+*.pickle
+
+
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary fix scripts — not part of final codebase
+fix_*.py
+build_*.py

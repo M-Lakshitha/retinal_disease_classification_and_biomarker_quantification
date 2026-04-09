@@ -1,0 +1,4 @@
+Feature,Skewness,Kurtosis,Interpretation_Skew,Interpretation_Kurt
+log_laplacian_variance,-0.4531,0.0128,Approximately symmetric,Leptokurtic (heavy tails)
+vessel_contrast,-0.5408,2.2145,Left-skewed,Leptokurtic (heavy tails)
+power_spectrum_slope,1.8837,4.936,Right-skewed,Leptokurtic (heavy tails)

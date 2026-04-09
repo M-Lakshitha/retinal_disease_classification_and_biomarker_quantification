@@ -1,0 +1,4 @@
+Feature,Skewness,Kurtosis,Interpretation_Skew,Interpretation_Kurt
+log_laplacian_variance,0.4861,-0.8042,Approximately symmetric,Platykurtic (light tails)
+vessel_contrast,-0.4187,-0.7555,Approximately symmetric,Platykurtic (light tails)
+power_spectrum_slope,0.382,-1.0238,Approximately symmetric,Platykurtic (light tails)
